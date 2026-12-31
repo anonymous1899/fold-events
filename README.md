@@ -20,6 +20,12 @@ Install Node.js 26. From this folder run **npm ci** and **npm start**. Open http
 
 Use Set up private workspace in the footer to create the first organizer password. Keep it safe. There is no password recovery. The private catalog starts empty. Create an event, choose artwork or upload a photo, set local Bahrain times and ticket tiers, save a draft and publish. This publishes to the local catalog only. Use a separate browser profile to experience guest access. The organizer can set a separate door staff password in Settings. Sessions expire after eight hours or server restart. Persistent data stays in SQLite.
 
+## Discovery and support
+
+Open the menu to browse categories, find organizers, read about Fold or check the FAQs. Each event links to its host and category. Organizers can edit the public biography on a host page.
+
+To try the enquiry workflow, open a host profile, choose **Contact organizer** and send a sample question. In **Organizer → Inbox**, find the message by its reference, mark it resolved and reopen it. All hosts share the workspace inbox. Messages stay in Fold and no email is sent.
+
 ## Screenshots
 
 [Event](event.png) · [Registration](registration.png) · [Sample ticket](ticket.png) · [Organizer](organizer.png) · [Check-in](checkin.png) · [Mobile](mobile.png)
