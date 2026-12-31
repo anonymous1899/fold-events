@@ -1,0 +1,9 @@
+{
+  "name": "fold-events",
+  "private": true,
+  "type": "module",
+  "engines": {"node": ">=26"},
+  "scripts": {"start":"node server.js","test":"node check.js"},
+  "dependencies":{"qrcode":"1.5.4","jsqr":"1.4.0"},
+  "devDependencies":{"playwright-core":"1.66.1"}
+}
